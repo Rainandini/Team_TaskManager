@@ -49,7 +49,7 @@ com.taskmanager
 ### 1️ Clone the repository
 
 ```
-git clone <your-repo-url>
+git clone <https://github.com/Rainandini/Team_TaskManager>
 cd task-manager
 ```
 
